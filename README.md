@@ -201,3 +201,4 @@ NEXT_PUBLIC_APP_URL=https://meetvoai.in
 - Keep Supabase service role keys only in server-side environments.
 - Re-run `npm run build` before production deploys.
 - Client-side rendering warnings for `/login`, `/messages`, and `/studio` are currently expected and do not block deployment.
+
